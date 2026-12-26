@@ -8,7 +8,7 @@ Record the screen at 1080p, browser at about 1280 wide, one continuous take if p
 dry run first without recording. Read the words roughly as written; it should sound like him,
 not like a script.
 
-Before recording: open https://medshub.tech/agents/ , add the Otari key in ⚙ AI model settings,
+Before recording: open https://minasami.github.io/cognizant-agentic-web/ , add the Otari key in ⚙ AI model settings,
 and send one message so the chat is warm. Then reload, so the recording starts on a clean page.
 
 | Time | On screen | What he says |
@@ -21,8 +21,8 @@ and send one message so the chat is warm. Then reload, so the recording starts o
 | 1:00 | Ask: "How much does Panadol Extra cost?" | (let it answer) "It gives the price, and it gives the basis with it: indicative, taken on the twelfth of October, catalogue version, signature." |
 | 1:10 | Ask: "Find a cheaper one with the same active ingredient." | "Abimol Extra, nine pounds, the same recorded combination of caffeine and paracetamol." |
 | 1:20 | Point at the caveat in the answer | "It matches only on the recorded active ingredient. Strength and form are not compared, and I would rather it say that than pretend two medicines are interchangeable." |
-| 1:30 | New tab: /agents/agent-manifest.json, then /agents/meds_hub_catalog.network.json | "The whole network is public data. Any other agentic website can load this network and run it in the visitor's browser, on the visitor's key. No server of mine, no lock-in." |
-| 1:45 | Back to the page | "A signature proves where a record came from, not when its price was last true. That is why the date is on every single answer. It is open source, over 85,895 records, on MedS Hub." |
+| 1:30 | New tab: /agent-manifest.json, then /meds_hub_catalog.network.json (both on minasami.github.io/cognizant-agentic-web/) | "The whole network is public data. Any other agentic website can load this network and run it in the visitor's browser, on the visitor's key. No server of mine, no lock-in." |
+| 1:45 | Back to the page | "A signature proves where a record came from, not when its price was last true. That is why the date is on every single answer. It is open source on GitHub, over 85,895 records, on MedS Hub." |
 | 1:55 | Stop | (end) |
 
 ## What to say if a step misbehaves

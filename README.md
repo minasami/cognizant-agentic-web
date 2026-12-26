@@ -21,8 +21,10 @@ Checked against the organizers' own Stage 1 script (`conformance/check_site.mjs`
 [cognizant-ai-labs/agentic-web](https://github.com/cognizant-ai-labs/agentic-web), commit
 `588a6b150af31d513a3a8df1be2349d51eabeb58`):
 
-- **PASS.** 25 pass, 1 warn, 2 info. The warn is `S2 site.https` and is only the local
-  `http://127.0.0.1` address used during the build; it passes on this site's HTTPS origin.
+- **PASS on this site's live HTTPS origin: 26 pass, 0 warn, 2 info** (26 Dec 2026). Output:
+  [artifacts/conformance-live.txt](artifacts/conformance-live.txt).
+- Against a local `http://127.0.0.1` server the same script gives 25 pass, 1 warn, 2 info; the
+  warn is `S2 site.https`, which is only the local address.
 - `P2 page.model` is info because the check ran without a model key; the page's requests to
   the router are unchanged by that.
 - `P4 page.asks` is info because no action an agent can call is irreversible.

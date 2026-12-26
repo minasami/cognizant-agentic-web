@@ -1,6 +1,7 @@
 # Devpost submission draft — MedS Hub price checker
 
-Not submitted. Waiting on Mena's word. Deadline 11 Jan 2027, 18:00 Cairo.
+Site is live and passes conformance. Not submitted yet: it needs the two-minute video.
+Deadline 11 Jan 2027, 18:00 Cairo.
 
 ## Project title
 
@@ -76,22 +77,21 @@ catalogue, and the same index is a small fix for the site's bandwidth bill.
 ## What is open
 
 The agent index builder, the network, the site actions, the page and the tests are open source
-with the site. The catalogue distribution it reads is already public and signed.
+(Apache-2.0) at https://github.com/minasami/cognizant-agentic-web. The catalogue distribution it reads is already public and signed.
 
 ## Links
 
-- Site: https://medshub.tech/agents/ (not deployed yet)
-- Agent manifest: https://medshub.tech/agents/agent-manifest.json
-- Network: https://medshub.tech/agents/meds_hub_catalog.network.json
+- Site: https://minasami.github.io/cognizant-agentic-web/
+- Agent manifest: https://minasami.github.io/cognizant-agentic-web/agent-manifest.json
+- Network: https://minasami.github.io/cognizant-agentic-web/meds_hub_catalog.network.json
 - Catalogue distribution: https://medshub.tech/data/catalog/manifest.json
-- Repository: https://github.com/minasami/medicine-support-hub
+- Repository: https://github.com/minasami/cognizant-agentic-web (Apache-2.0)
 - Video: (to record)
 
 ## Built with
 
 JavaScript, the Open Agentic Web MVP Profile 0.3, the reference browser runtime, Node 22 for the
-build and the tests, the MedS Hub catalogue API and its signed distribution, CloudFront and
-Amplify hosting.
+build and the tests, the MedS Hub catalogue API and its signed distribution, GitHub Pages hosting.
 
 ## What it does not do
 
