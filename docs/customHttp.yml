@@ -1,0 +1,35 @@
+# Amplify Hosting custom headers for the agentic site at /agents/.
+# Same form as infra/aws-phase1/amplify-custom-headers.yml in the Med S Hub repository.
+customHeaders:
+  - pattern: '/agents/agent-manifest.json'
+    headers:
+      - key: 'Access-Control-Allow-Origin'
+        value: '*'
+      - key: 'Cache-Control'
+        value: 'public, max-age=60'
+  - pattern: '/agents/meds_hub_catalog.network.json'
+    headers:
+      - key: 'Access-Control-Allow-Origin'
+        value: '*'
+      - key: 'Cache-Control'
+        value: 'public, max-age=60'
+  - pattern: '/agents/links.json'
+    headers:
+      - key: 'Access-Control-Allow-Origin'
+        value: '*'
+  - pattern: '/agents/agent-mcp.json'
+    headers:
+      - key: 'Access-Control-Allow-Origin'
+        value: '*'
+  - pattern: '/agents/.well-known/*'
+    headers:
+      - key: 'Access-Control-Allow-Origin'
+        value: '*'
+  - pattern: '/agents/runtime/sandbox-worker.js'
+    headers:
+      - key: 'Content-Security-Policy'
+        value: "default-src 'none'; script-src blob:; connect-src 'none'; worker-src 'none'"
+  - pattern: '/agents/catalog-index.json'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=3600'
