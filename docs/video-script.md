@@ -8,7 +8,7 @@ Record the screen at 1080p, browser at about 1280 wide, one continuous take if p
 dry run first without recording. Read the words roughly as written; it should sound like him,
 not like a script.
 
-Before recording: open https://minasami.github.io/cognizant-agentic-web/ , add the Otari key in ⚙ AI model settings,
+Before recording: open https://medshub.tech/agents/ , add the Otari key in ⚙ AI model settings,
 and send one message so the chat is warm. Then reload, so the recording starts on a clean page.
 
 | Time | On screen | What he says |

@@ -81,9 +81,9 @@ The agent index builder, the network, the site actions, the page and the tests a
 
 ## Links
 
-- Site: https://minasami.github.io/cognizant-agentic-web/
-- Agent manifest: https://minasami.github.io/cognizant-agentic-web/agent-manifest.json
-- Network: https://minasami.github.io/cognizant-agentic-web/meds_hub_catalog.network.json
+- Site: https://medshub.tech/agents/
+- Agent manifest: https://medshub.tech/agents/agent-manifest.json
+- Network: https://medshub.tech/agents/meds_hub_catalog.network.json
 - Catalogue distribution: https://medshub.tech/data/catalog/manifest.json
 - Repository: https://github.com/minasami/cognizant-agentic-web (Apache-2.0)
 - Video: (to record)

@@ -3,7 +3,7 @@
 An open agentic website over the MedS Hub catalogue of Egyptian medicines, built for the
 [Cognizant Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/).
 
-**Live site: https://minasami.github.io/cognizant-agentic-web/**
+**Live site: https://medshub.tech/agents/** (the same build is also served at https://minasami.github.io/cognizant-agentic-web/)
 
 Ask it what a medicine costs in Egypt, and the answer comes from a signed catalogue record
 rather than from a language model's memory. Every answer carries the catalogue version, the
